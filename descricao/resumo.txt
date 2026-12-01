@@ -1,0 +1,15 @@
+RESUMO CURTO (campo "Summary" na CurseForge e no Modrinth)
+
+English (recomendado — é o que aparece na busca):
+Harness the tides! Tidal mills, submerged turbines, osmotic membranes, accumulators, sluice gates and underwater cables in three tiers. Forge Energy (FE) compatible.
+
+Português:
+Gere energia com as marés! Moinhos, turbinas submersas, membranas osmóticas, acumuladores, comportas e cabos subaquáticos em três tiers. Compatível com FE.
+
+
+CATEGORIAS SUGERIDAS
+CurseForge: Technology > Energy (principal), Technology
+Modrinth:   Technology (principal), Utility
+
+TAGS / PALAVRAS-CHAVE
+tidal, tide, energy, power, FE, water wheel, turbine, ocean, generator, NeoForge

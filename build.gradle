@@ -1,6 +1,7 @@
 plugins {
     id 'java-library'
     id 'net.neoforged.moddev' version '2.0.78'
+    id 'me.modmuss50.mod-publish-plugin' version '1.1.0'
 }
 
 version = mod_version
@@ -50,4 +51,52 @@ dependencies {
 
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
+}
+
+// ---------------------------------------------------------------------------
+// Publicacao automatica: ./gradlew publishMods
+// Envia o jar para CurseForge, Modrinth e GitHub Releases de uma vez.
+// Tokens vem de variaveis de ambiente (nunca coloque tokens neste arquivo):
+//   CURSEFORGE_TOKEN, MODRINTH_TOKEN, GITHUB_TOKEN
+// IDs dos projetos ficam em gradle.properties (curseforge_project_id, modrinth_project_id).
+// Sem tokens ou IDs, roda em modo simulacao (dry run) e so gera os arquivos em build/.
+// Notas de cada versao: changelogs/<versao>.md
+// ---------------------------------------------------------------------------
+def token = { String nome -> providers.environmentVariable(nome).getOrNull() }
+def idCurse = project.findProperty('curseforge_project_id')?.toString()?.trim()
+def idModrinth = project.findProperty('modrinth_project_id')?.toString()?.trim()
+def podePublicar = token('CURSEFORGE_TOKEN') && token('MODRINTH_TOKEN') && token('GITHUB_TOKEN') && idCurse && idModrinth
+
+publishMods {
+    file = jar.archiveFile
+    changelog = providers.fileContents(layout.projectDirectory.file("changelogs/${mod_version}.md")).asText
+    version = mod_version
+    displayName = "Tidal Estuary ${mod_version} (Minecraft ${minecraft_version}, NeoForge)"
+    type = STABLE
+    modLoaders.add('neoforge')
+    dryRun = !podePublicar
+
+    curseforge {
+        accessToken = providers.environmentVariable('CURSEFORGE_TOKEN').orElse('simulacao')
+        projectId = idCurse ?: '000000'
+        minecraftVersions.add(minecraft_version)
+        javaVersions.add(JavaVersion.VERSION_21)
+        clientRequired = true
+        serverRequired = true
+        requires('geckolib')
+    }
+
+    modrinth {
+        accessToken = providers.environmentVariable('MODRINTH_TOKEN').orElse('simulacao')
+        projectId = idModrinth ?: 'AAAAAAAA'
+        minecraftVersions.add(minecraft_version)
+        requires('geckolib')
+    }
+
+    github {
+        accessToken = providers.environmentVariable('GITHUB_TOKEN').orElse('simulacao')
+        repository = 'brendorodr/tidal-estuary'
+        commitish = 'main'
+        tagName = "v${mod_version}"
+    }
 }

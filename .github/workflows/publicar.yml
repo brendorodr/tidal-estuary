@@ -1,0 +1,45 @@
+# Publica uma nova versao quando uma tag vX.Y.Z e enviada ao GitHub.
+# Antes de publicar: compila e roda os GameTests. Se algum teste falhar, nada e publicado.
+# Segredos necessarios (Settings > Secrets and variables > Actions):
+#   CURSEFORGE_TOKEN, MODRINTH_TOKEN   (o GITHUB_TOKEN ja vem pronto)
+name: Publicar versao
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Conferir versao da tag
+        run: |
+          VERSAO=$(grep '^mod_version=' gradle.properties | cut -d= -f2)
+          if [ "v$VERSAO" != "${GITHUB_REF_NAME}" ]; then
+            echo "A tag ${GITHUB_REF_NAME} nao bate com mod_version=$VERSAO em gradle.properties"; exit 1
+          fi
+          test -f "changelogs/$VERSAO.md" || { echo "Falta changelogs/$VERSAO.md"; exit 1; }
+
+      - name: Compilar e testar
+        run: |
+          chmod +x gradlew
+          ./gradlew build runGameTestServer --no-daemon
+
+      - name: Publicar (CurseForge, Modrinth e GitHub)
+        env:
+          CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
+          MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: ./gradlew publishMods --no-daemon

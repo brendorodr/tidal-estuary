@@ -35,6 +35,15 @@ Precisa do **JDK 21**.
 ./gradlew runGameTestServer  # roda os testes automaticos (GameTest)
 ```
 
+## Publicar uma nova versão
+
+1. Mude `mod_version` em `gradle.properties` e escreva as notas em `changelogs/<versao>.md`.
+2. Faça commit e envie uma tag com a versão: `git tag v1.1.0` e `git push origin main v1.1.0`.
+3. O GitHub Actions compila, roda os testes e publica na **CurseForge**, no **Modrinth** e nas **Releases** do GitHub.
+
+Para isso o repositório precisa dos segredos `CURSEFORGE_TOKEN` e `MODRINTH_TOKEN`, e o `gradle.properties`
+precisa de `curseforge_project_id` e `modrinth_project_id`. Sem eles, `./gradlew publishMods` só simula o envio.
+
 ## Estrutura
 
 - `src/main/java/com/estuario/` — código (máquinas, energia, cabos, telas, testes)

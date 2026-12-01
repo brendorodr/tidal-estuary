@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tidal Estuary - descrição CurseForge</title>
+<style>
+  body { font-family: Arial, sans-serif; max-width: 760px; margin: 24px auto; padding: 0 16px; line-height: 1.5; color: #222; }
+  .aviso { background: #fff4d6; border: 1px solid #e8c766; padding: 10px 14px; margin-bottom: 24px; font-size: 14px; }
+  table { border-collapse: collapse; margin: 8px 0 16px; }
+  th, td { border: 1px solid #999; padding: 6px 12px; text-align: left; }
+</style>
+</head>
+<body>
+
+<div class="aviso">
+  <button id="copiar" style="font-size:15px;padding:6px 14px;cursor:pointer">Copiar descrição</button>
+  <span id="ok" style="margin-left:10px"></span>
+  <div style="margin-top:6px">Depois é só colar (<b>Ctrl+V</b>) no campo de descrição da CurseForge. As tabelas e os títulos vão junto.</div>
+</div>
+<script>
+  document.getElementById('copiar').addEventListener('click', function () {
+    var sel = window.getSelection();
+    var range = document.createRange();
+    range.selectNodeContents(document.getElementById('descricao'));
+    sel.removeAllRanges();
+    sel.addRange(range);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    sel.removeAllRanges();
+    document.getElementById('ok').textContent = ok ? 'Copiado!' : 'Não deu certo: selecione o texto abaixo e use Ctrl+C.';
+  });
+</script>
+
+<div id="descricao">
+<p>Tidal Estuary adds tidal power to Minecraft. Build water wheels on the shore, sink turbines into the sea, and set up an osmotic membrane where a river meets the ocean. Every machine comes in three tiers and runs on Forge Energy (FE), so it works with cables and machines from other mods.</p>
+
+<p><strong>Requires <a href="https://www.curseforge.com/minecraft/mc-mods/geckolib">GeckoLib</a>.</strong> Minecraft 1.21.1, NeoForge.</p>
+
+<h2>How the tide works</h2>
+<p>The sea rises and falls twice every Minecraft day. Mills and turbines follow the current, which is strongest halfway between high and low tide and almost stops when the tide turns. Full and new moons bring the strongest tides, quarter moons the weakest. There are no tides in the Nether or the End.</p>
+
+<h2>Generators</h2>
+<table>
+  <thead>
+    <tr><th></th><th>Tier I</th><th>Tier II</th><th>Tier III</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Tidal Mill</td><td>20 FE/t</td><td>60 FE/t</td><td>160 FE/t</td></tr>
+    <tr><td>Tidal Turbine</td><td>40 FE/t</td><td>120 FE/t</td><td>320 FE/t</td></tr>
+    <tr><td>Osmotic Membrane</td><td>12 FE/t</td><td>36 FE/t</td><td>96 FE/t</td></tr>
+  </tbody>
+</table>
+
+<p>The <strong>Tidal Mill</strong> needs water under its wheel (at least 3 blocks in the 3×3 area below it).</p>
+<p>The <strong>Tidal Turbine</strong> has to be underwater, with water on at least 4 of its 6 sides.</p>
+<p>The <strong>Osmotic Membrane</strong> ignores the tide and runs day and night, but only in a real estuary: it needs water next to it and both a river and an ocean (or beach) within 16 blocks. It uses Osmotic Filters, and each one lasts an hour.</p>
+
+<h2>Storage and control</h2>
+<p>The <strong>Tidal Accumulator</strong> holds 500k, 2M or 8M FE depending on the tier, and moves 1,000, 4,000 or 16,000 FE/t. It takes power from every side and only sends it out the front, the side with the yellow and black stripe. It has slots to charge and drain items and gives a comparator signal.</p>
+<p>The <strong>Sluice Gate</strong> boosts every turbine within 4 blocks while it's open, up to double their output. The more Dam Concrete you build around it (up to 24 blocks), the bigger the boost. You can open it from its screen or wire it to redstone.</p>
+
+<h2>Cables</h2>
+<p>Copper, Reinforced and Advanced cables carry 1,000, 4,000 and 16,000 FE/t per network. They only connect to cables of the same tier, plus any block that uses FE. They can be placed underwater, and a flooded cable still counts as water for turbines and mills.</p>
+
+<h2>Getting started</h2>
+<ol>
+  <li>Craft a Tidal Mill (logs, planks and copper) and place it on the shore with water under the wheel.</li>
+  <li>Run copper cable to a Tidal Accumulator and watch it charge as the tide moves.</li>
+  <li>Upgrade machines with iron and prismarine shards for Tier II, then diamonds and prismarine crystals for Tier III. Accumulators use gold and redstone blocks for Tier II.</li>
+  <li>Look for a river mouth to set up an Osmotic Membrane for steady power.</li>
+</ol>
+
+<h2>Source and license</h2>
+<p>MIT licensed, so feel free to use it in modpacks. Source code and bug reports: <a href="https://github.com/brendorodr/tidal-estuary">github.com/brendorodr/tidal-estuary</a></p>
+<p>Also available in Brazilian Portuguese.</p>
+
+<hr>
+
+<h2>Em português</h2>
+<p>O Tidal Estuary traz energia das marés para o Minecraft. Construa rodas d'água na costa, afunde turbinas no mar e monte uma membrana osmótica onde o rio encontra o oceano. Todas as máquinas têm três tiers e usam Forge Energy (FE), então funcionam com cabos e máquinas de outros mods.</p>
+<p>O mar sobe e desce duas vezes por dia no jogo. Moinhos e turbinas seguem a corrente, que é mais forte no meio da maré e quase para quando ela vira. Lua cheia e lua nova dão as marés mais fortes.</p>
+<ul>
+  <li><strong>Moinho de Maré:</strong> precisa de água embaixo da roda.</li>
+  <li><strong>Turbina de Maré:</strong> precisa estar submersa, com água em pelo menos 4 lados.</li>
+  <li><strong>Membrana Osmótica:</strong> gera o tempo todo, mas só perto de um rio e de um oceano, e gasta Filtros Osmóticos.</li>
+  <li><strong>Acumulador de Maré:</strong> guarda a energia e envia só pela frente.</li>
+  <li><strong>Comporta:</strong> aberta, aumenta a geração das turbinas próximas (até o dobro com Concreto de Barragem em volta).</li>
+  <li><strong>Cabos:</strong> de cobre, reforçado e avançado, e funcionam debaixo d'água.</li>
+</ul>
+<p>Requer GeckoLib. Licença MIT.</p>
+</div>
+
+</body>
+</html>

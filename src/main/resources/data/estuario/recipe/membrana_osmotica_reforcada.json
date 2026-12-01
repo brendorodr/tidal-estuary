@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "ABA",
+    "BXB",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:iron_ingot"
+    },
+    "B": {
+      "item": "minecraft:prismarine_shard"
+    },
+    "X": {
+      "item": "estuario:membrana_osmotica"
+    }
+  },
+  "result": {
+    "id": "estuario:membrana_osmotica_reforcada",
+    "count": 1
+  }
+}

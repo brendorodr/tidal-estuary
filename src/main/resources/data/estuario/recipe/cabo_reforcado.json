@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "CPC",
+    "PIP",
+    "CPC"
+  ],
+  "key": {
+    "C": {
+      "item": "estuario:cabo_de_cobre"
+    },
+    "P": {
+      "item": "minecraft:prismarine_shard"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "id": "estuario:cabo_reforcado",
+    "count": 4
+  }
+}

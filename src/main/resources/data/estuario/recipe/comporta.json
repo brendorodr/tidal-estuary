@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "CIC",
+    "CTC",
+    "CTC"
+  ],
+  "key": {
+    "C": {
+      "item": "estuario:concreto_de_barragem"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "T": {
+      "item": "minecraft:iron_trapdoor"
+    }
+  },
+  "result": {
+    "id": "estuario:comporta",
+    "count": 1
+  }
+}

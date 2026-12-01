@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "CPC",
+    "PDP",
+    "CPC"
+  ],
+  "key": {
+    "C": {
+      "item": "estuario:cabo_reforcado"
+    },
+    "P": {
+      "item": "minecraft:prismarine_crystals"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "result": {
+    "id": "estuario:cabo_avancado",
+    "count": 4
+  }
+}

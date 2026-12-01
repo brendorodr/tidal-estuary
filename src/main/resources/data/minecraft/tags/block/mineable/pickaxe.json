@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "estuario:turbina_de_mare",
+    "estuario:turbina_de_mare_reforcada",
+    "estuario:turbina_de_mare_avancada",
+    "estuario:membrana_osmotica",
+    "estuario:membrana_osmotica_reforcada",
+    "estuario:membrana_osmotica_avancada",
+    "estuario:acumulador_de_mare",
+    "estuario:acumulador_de_mare_reforcado",
+    "estuario:acumulador_de_mare_avancado",
+    "estuario:comporta",
+    "estuario:concreto_de_barragem",
+    "estuario:cabo_de_cobre",
+    "estuario:cabo_reforcado",
+    "estuario:cabo_avancado"
+  ]
+}

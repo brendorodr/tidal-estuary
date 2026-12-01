@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "estuario:block/concreto_de_barragem",
+    "top": "estuario:block/concreto_de_barragem_topo",
+    "bottom": "estuario:block/concreto_de_barragem_topo"
+  }
+}

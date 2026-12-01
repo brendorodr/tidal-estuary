@@ -1,0 +1,196 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "estuario:block/cabo_de_cobre",
+    "cabo": "estuario:block/cabo_de_cobre",
+    "ponta": "estuario:block/cabo_de_cobre_ponta"
+  },
+  "elements": [
+    {
+      "from": [
+        5.5,
+        5.5,
+        5.5
+      ],
+      "to": [
+        10.5,
+        10.5,
+        10.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5.5,
+            5.5,
+            10.5,
+            10.5
+          ],
+          "texture": "#ponta"
+        },
+        "south": {
+          "uv": [
+            5.5,
+            5.5,
+            10.5,
+            10.5
+          ],
+          "texture": "#ponta"
+        },
+        "east": {
+          "uv": [
+            5.5,
+            5.5,
+            10.5,
+            10.5
+          ],
+          "texture": "#ponta"
+        },
+        "west": {
+          "uv": [
+            5.5,
+            5.5,
+            10.5,
+            10.5
+          ],
+          "texture": "#ponta"
+        },
+        "up": {
+          "uv": [
+            5.5,
+            5.5,
+            10.5,
+            10.5
+          ],
+          "texture": "#ponta"
+        },
+        "down": {
+          "uv": [
+            5.5,
+            5.5,
+            10.5,
+            10.5
+          ],
+          "texture": "#ponta"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        6,
+        6
+      ],
+      "to": [
+        5.5,
+        10,
+        10
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            10.5,
+            6,
+            16,
+            10
+          ],
+          "texture": "#cabo"
+        },
+        "south": {
+          "uv": [
+            0,
+            6,
+            5.5,
+            10
+          ],
+          "texture": "#cabo"
+        },
+        "west": {
+          "uv": [
+            6,
+            6,
+            10,
+            10
+          ],
+          "texture": "#ponta"
+        },
+        "up": {
+          "uv": [
+            0,
+            6,
+            5.5,
+            10
+          ],
+          "texture": "#cabo"
+        },
+        "down": {
+          "uv": [
+            0,
+            6,
+            5.5,
+            10
+          ],
+          "texture": "#cabo"
+        }
+      }
+    },
+    {
+      "from": [
+        10.5,
+        6,
+        6
+      ],
+      "to": [
+        16,
+        10,
+        10
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            6,
+            5.5,
+            10
+          ],
+          "texture": "#cabo"
+        },
+        "south": {
+          "uv": [
+            10.5,
+            6,
+            16,
+            10
+          ],
+          "texture": "#cabo"
+        },
+        "east": {
+          "uv": [
+            6,
+            6,
+            10,
+            10
+          ],
+          "texture": "#ponta"
+        },
+        "up": {
+          "uv": [
+            10.5,
+            6,
+            16,
+            10
+          ],
+          "texture": "#cabo"
+        },
+        "down": {
+          "uv": [
+            10.5,
+            6,
+            16,
+            10
+          ],
+          "texture": "#cabo"
+        }
+      }
+    }
+  ]
+}

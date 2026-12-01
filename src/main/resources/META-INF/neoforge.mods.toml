@@ -1,0 +1,35 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "estuario"
+version = "1.0.0"
+displayName = "Tidal Estuary"
+displayURL = "https://github.com/brendorodr/tidal-estuary"
+issueTrackerURL = "https://github.com/brendorodr/tidal-estuary/issues"
+authors = "brendorodr"
+description = '''
+Energia das marés: moinhos, turbinas, membranas osmóticas, acumuladores e comportas, em três tiers.
+'''
+
+[[dependencies.estuario]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.estuario]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.estuario]]
+modId = "geckolib"
+type = "required"
+versionRange = "[4.7,)"
+ordering = "AFTER"
+side = "BOTH"

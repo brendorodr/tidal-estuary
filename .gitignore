@@ -1,0 +1,17 @@
+﻿# ferramentas locais e saidas de build
+.build-tools/
+.gradle/
+build/
+run/
+*.log
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+out/
+
+# arquivos antigos (versao 1, antes do GeckoLib)
+backup_modelos_*/
+preview/
+ferramentas/visualizador_modelo.html

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "ABA",
+    "BXB",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:diamond"
+    },
+    "B": {
+      "item": "minecraft:prismarine_crystals"
+    },
+    "X": {
+      "item": "estuario:acumulador_de_mare_reforcado"
+    }
+  },
+  "result": {
+    "id": "estuario:acumulador_de_mare_avancado",
+    "count": 1
+  }
+}

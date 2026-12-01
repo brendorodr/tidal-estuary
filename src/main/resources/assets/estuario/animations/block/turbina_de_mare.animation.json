@@ -1,0 +1,51 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.turbina_de_mare.girando": {
+      "loop": true,
+      "animation_length": 2,
+      "bones": {
+        "rotor": {
+          "rotation": {
+            "0": {
+              "vector": [
+                0,
+                0,
+                0
+              ]
+            },
+            "0.5": {
+              "vector": [
+                0,
+                0,
+                90
+              ]
+            },
+            "1": {
+              "vector": [
+                0,
+                0,
+                180
+              ]
+            },
+            "1.5": {
+              "vector": [
+                0,
+                0,
+                270
+              ]
+            },
+            "2": {
+              "vector": [
+                0,
+                0,
+                360
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "geckolib_format_version": 2
+}

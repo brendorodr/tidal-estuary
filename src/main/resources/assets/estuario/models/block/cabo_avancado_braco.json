@@ -1,0 +1,68 @@
+{
+  "textures": {
+    "particle": "estuario:block/cabo_avancado",
+    "cabo": "estuario:block/cabo_avancado",
+    "ponta": "estuario:block/cabo_avancado_ponta"
+  },
+  "elements": [
+    {
+      "from": [
+        6,
+        6,
+        0
+      ],
+      "to": [
+        10,
+        10,
+        5.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            6,
+            10,
+            10
+          ],
+          "texture": "#ponta"
+        },
+        "east": {
+          "uv": [
+            10.5,
+            6,
+            16,
+            10
+          ],
+          "texture": "#cabo"
+        },
+        "west": {
+          "uv": [
+            0,
+            6,
+            5.5,
+            10
+          ],
+          "texture": "#cabo"
+        },
+        "up": {
+          "uv": [
+            6,
+            0,
+            10,
+            5.5
+          ],
+          "texture": "#cabo"
+        },
+        "down": {
+          "uv": [
+            6,
+            10.5,
+            10,
+            16
+          ],
+          "texture": "#cabo"
+        }
+      }
+    }
+  ]
+}

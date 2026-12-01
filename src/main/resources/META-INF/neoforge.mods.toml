@@ -9,6 +9,7 @@ displayName = "Tidal Estuary"
 displayURL = "https://github.com/brendorodr/tidal-estuary"
 issueTrackerURL = "https://github.com/brendorodr/tidal-estuary/issues"
 authors = "brendorodr"
+logoFile = "logo.png"
 description = '''
 Energia das marés: moinhos, turbinas, membranas osmóticas, acumuladores e comportas, em três tiers.
 '''

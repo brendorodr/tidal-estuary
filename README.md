@@ -1,3 +1,5 @@
+<img src="arte/icone_512.png" alt="Tidal Estuary" width="160" align="right">
+
 # Tidal Estuary
 
 Mod de **energia das marés** para Minecraft **1.21.1** (NeoForge + GeckoLib 4).

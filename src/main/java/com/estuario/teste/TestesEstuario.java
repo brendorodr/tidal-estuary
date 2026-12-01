@@ -6,7 +6,10 @@ import com.estuario.bloco.BlocoMaquina;
 import com.estuario.bloco.entidade.AcumuladorBlockEntity;
 import com.estuario.bloco.entidade.ComportaBlockEntity;
 import com.estuario.bloco.entidade.MaquinaBlockEntity;
+import com.estuario.GuiaInicial;
 import com.estuario.cabo.CaboBlock;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.level.GameType;
 import net.minecraft.world.level.block.state.BlockState;
 import com.estuario.maquina.Status;
 import com.estuario.maquina.TipoMaquina;
@@ -236,11 +239,22 @@ public final class TestesEstuario {
         });
     }
 
+    // ------------------------------------------------------------------ guia
+    @GameTest(template = "vazio")
+    public static void guiaEntregueSoUmaVez(GameTestHelper h) {
+        Player jogador = h.makeMockPlayer(GameType.SURVIVAL);
+        h.assertTrue(GuiaInicial.darSeNecessario(jogador), "primeira entrada deveria dar o guia");
+        h.assertFalse(GuiaInicial.darSeNecessario(jogador), "segunda entrada nao deveria dar outro guia");
+        int livros = jogador.getInventory().countItem(ModItems.GUIA_DO_ESTUARIO.get());
+        h.assertTrue(livros == 1, "jogador deveria ter 1 guia, tem " + livros);
+        h.succeed();
+    }
+
     @GameTest(template = "vazio")
     public static void receitasCarregadas(GameTestHelper h) {
         String[] ids = {"concreto_de_barragem", "comporta", "filtro_osmotico", "moinho_de_mare_avancado",
                 "turbina_de_mare_reforcada", "membrana_osmotica_avancada", "acumulador_de_mare_avancado",
-                "cabo_de_cobre", "cabo_reforcado", "cabo_avancado"};
+                "cabo_de_cobre", "cabo_reforcado", "cabo_avancado", "guia_do_estuario"};
         for (String id : ids) {
             h.assertTrue(h.getLevel().getRecipeManager().byKey(Estuario.id(id)).isPresent(), "receita faltando: " + id);
         }

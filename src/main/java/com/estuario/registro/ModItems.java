@@ -2,6 +2,7 @@ package com.estuario.registro;
 
 import com.estuario.Estuario;
 import com.estuario.bloco.BlocoMaquina;
+import com.estuario.item.GuiaItem;
 import com.estuario.item.ItemMaquina;
 import com.estuario.maquina.TipoMaquina;
 import java.util.ArrayList;
@@ -31,6 +32,9 @@ public final class ModItems {
                     linhas.add(Component.translatable("tooltip.estuario.filtro").withStyle(ChatFormatting.GRAY));
                 }
             });
+
+    public static final DeferredItem<GuiaItem> GUIA_DO_ESTUARIO = ITEMS.register("guia_do_estuario",
+            () -> new GuiaItem(new Item.Properties().stacksTo(1)));
 
     public static final List<DeferredItem<BlockItem>> CABOS = ModBlocks.CABOS.stream()
             .map(b -> ITEMS.registerSimpleBlockItem(b.getId().getPath(), b))

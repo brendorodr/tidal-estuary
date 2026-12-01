@@ -15,6 +15,7 @@ public final class ModTabs {
             .title(Component.translatable("itemGroup.estuario"))
             .icon(() -> new ItemStack(ModItems.MAQUINAS.get(3).get()))
             .displayItems((params, saida) -> {
+                saida.accept(ModItems.GUIA_DO_ESTUARIO.get());
                 saida.accept(ModItems.CONCRETO_DE_BARRAGEM.get());
                 saida.accept(ModItems.FILTRO_OSMOTICO.get());
                 ModItems.CABOS.forEach(i -> saida.accept(i.get()));

@@ -687,6 +687,134 @@ TEXTOS = {
 }
 
 
+# ================================================================ guia (livro dentro do jogo)
+# Cada "\n" vira um novo paragrafo no livro.
+GUIA = {
+    "item.estuario.guia_do_estuario": ("Guia do Estuário", "Estuary Guide"),
+    "tooltip.estuario.guia": ("Botão direito para ler.", "Right-click to read."),
+    "guia.estuario.titulo": ("Guia do Estuário", "Estuary Guide"),
+    "guia.estuario.subtitulo": ("Energia das marés, do moinho à membrana.", "Tidal power, from mill to membrane."),
+    "guia.estuario.sumario": ("Sumário", "Contents"),
+
+    "guia.estuario.inicio.titulo": ("Começando", "Getting started"),
+    "guia.estuario.inicio.texto": (
+        "Este guia explica cada máquina do Tidal Estuary. Clique num capítulo do sumário ou use as setas.\n"
+        "Toda energia aqui é FE, então os geradores também alimentam máquinas de outros mods.\n"
+        "Um bom começo: um Moinho de Maré na beira do mar, um Cabo de Cobre e um Acumulador de Maré.\n"
+        "Perdeu este livro? Junte um livro com uma alga.",
+        "This guide explains every machine in Tidal Estuary. Click a chapter in the contents or use the arrows.\n"
+        "All power here is FE, so these generators can also run machines from other mods.\n"
+        "A good start: a Tidal Mill on the shore, some Copper Cable and a Tidal Accumulator.\n"
+        "Lost this book? Craft a book with some kelp."),
+
+    "guia.estuario.mare.titulo": ("A maré", "The tide"),
+    "guia.estuario.mare.texto": (
+        "O mar sobe e desce duas vezes por dia. Moinhos e turbinas seguem a corrente, que é mais forte no meio "
+        "da enchente e da vazante e quase para quando a maré vira.\n"
+        "A lua também conta: lua cheia e lua nova dão as marés mais fortes, quarto crescente e minguante as mais fracas.\n"
+        "No Nether e no End não existe maré.\n"
+        "A tela de cada gerador mostra a maré naquele momento.",
+        "The sea rises and falls twice a day. Mills and turbines follow the current, which is strongest halfway "
+        "through the rising and falling tide and almost stops when the tide turns.\n"
+        "The moon matters too: full and new moons bring the strongest tides, quarter moons the weakest.\n"
+        "There are no tides in the Nether or the End.\n"
+        "Every generator's screen shows the current tide."),
+
+    "guia.estuario.moinho.titulo": ("Moinho de Maré", "Tidal Mill"),
+    "guia.estuario.moinho.texto": (
+        "A roda precisa de água embaixo: pelo menos 3 dos 9 blocos logo abaixo do moinho. Quanto mais água, mais energia.\n"
+        "Gera até 20, 60 ou 160 FE/t, conforme o tier.\n"
+        "A energia sai por todos os lados, para cabos e máquinas encostadas.",
+        "The wheel needs water below it: at least 3 of the 9 blocks right under the mill. More water, more power.\n"
+        "Makes up to 20, 60 or 160 FE/t depending on the tier.\n"
+        "Power goes out every side, into cables and machines touching it."),
+
+    "guia.estuario.turbina.titulo": ("Turbina de Maré", "Tidal Turbine"),
+    "guia.estuario.turbina.texto": (
+        "Afunde a turbina: ela precisa de água em pelo menos 4 dos seus 6 lados. Cabos alagados também contam como água.\n"
+        "Gera até 40, 120 ou 320 FE/t, conforme o tier.\n"
+        "Uma Comporta aberta por perto pode dobrar a geração.",
+        "Sink the turbine: it needs water on at least 4 of its 6 sides. Flooded cables count as water too.\n"
+        "Makes up to 40, 120 or 320 FE/t depending on the tier.\n"
+        "An open Sluice Gate nearby can double its output."),
+
+    "guia.estuario.comporta.titulo": ("Comporta", "Sluice Gate"),
+    "guia.estuario.comporta.texto": (
+        "Aberta, a comporta dá bônus a todas as turbinas a até 4 blocos.\n"
+        "O bônus cresce com o Concreto de Barragem a até 3 blocos dela. Com 24 blocos, a geração das turbinas dobra.\n"
+        "Abra pela tela ou use redstone: dá para ignorar o sinal, abrir com sinal ou fechar com sinal.",
+        "While open, the gate boosts every turbine within 4 blocks.\n"
+        "The boost grows with the Dam Concrete within 3 blocks of the gate. With 24 blocks, turbine output doubles.\n"
+        "Open it from its screen or use redstone: ignore the signal, open on signal or close on signal."),
+
+    "guia.estuario.membrana.titulo": ("Membrana Osmótica", "Osmotic Membrane"),
+    "guia.estuario.membrana.texto": (
+        "A membrana gera energia onde água doce encontra água salgada. Ela precisa de um rio e de um oceano "
+        "(ou praia) a até 16 blocos, e de água em pelo menos 2 lados.\n"
+        "Não depende da maré: gera 12, 36 ou 96 FE/t sem parar.\n"
+        "Coloque um Filtro Osmótico no slot de cima. Cada filtro dura uma hora.",
+        "The membrane makes power where fresh water meets salt water. It needs a river and an ocean (or beach) "
+        "within 16 blocks, and water on at least 2 sides.\n"
+        "It ignores the tide: 12, 36 or 96 FE/t, nonstop.\n"
+        "Put an Osmotic Filter in the top slot. Each filter lasts an hour."),
+
+    "guia.estuario.acumulador.titulo": ("Acumulador de Maré", "Tidal Accumulator"),
+    "guia.estuario.acumulador.texto": (
+        "Guarda a energia dos geradores: 500 mil, 2 milhões ou 8 milhões de FE.\n"
+        "Recebe por todos os lados e envia só pela frente, o lado com a faixa amarela e preta.\n"
+        "O slot de cima carrega itens; o de baixo descarrega itens para dentro do acumulador.\n"
+        "Um comparador encostado dá sinal de redstone conforme a carga.",
+        "Stores power from your generators: 500k, 2M or 8M FE.\n"
+        "Takes power on every side and only sends it out the front, the side with the yellow and black stripe.\n"
+        "The top slot charges items; the bottom slot drains items into the accumulator.\n"
+        "A comparator next to it gives a redstone signal based on its charge."),
+
+    "guia.estuario.cabos.titulo": ("Cabos", "Cables"),
+    "guia.estuario.cabos.texto": (
+        "Os cabos levam a energia entre geradores, acumuladores e máquinas, inclusive de outros mods.\n"
+        "Cobre leva 1.000 FE/t, Reforçado 4.000 e Avançado 16.000, somando a rede toda.\n"
+        "Cabos de tipos diferentes não se ligam entre si. Podem ficar debaixo d'água sem problema.",
+        "Cables carry power between generators, accumulators and machines, including other mods.\n"
+        "Copper carries 1,000 FE/t, Reinforced 4,000 and Advanced 16,000, for the whole network.\n"
+        "Different cable types don't connect to each other. They work fine underwater."),
+
+    "guia.estuario.tiers.titulo": ("Tiers", "Tiers"),
+    "guia.estuario.tiers.texto": (
+        "Toda máquina tem três tiers. Para subir, faça a receita com a máquina anterior no centro.\n"
+        "O Tier II usa ferro e fragmentos de prismarinho; o Tier III, diamante e cristais de prismarinho. "
+        "O acumulador usa ouro e blocos de redstone no Tier II.\n"
+        "Os geradores rendem 3x no Tier II e 8x no Tier III.",
+        "Every machine has three tiers. To upgrade, craft it with the previous machine in the middle.\n"
+        "Tier II uses iron and prismarine shards; Tier III uses diamonds and prismarine crystals. "
+        "Accumulators use gold and redstone blocks for Tier II.\n"
+        "Generators make 3x at Tier II and 8x at Tier III."),
+}
+
+
+def t_guia():
+    im = Image.new("RGBA", (16, 16), (0, 0, 0, 0))
+    capa, capa_esc, ouro, papel = (40, 112, 106), (22, 70, 66), (236, 204, 84), (238, 228, 204)
+    for y in range(2, 15):
+        for x in range(2, 14):
+            if x == 13 or y == 14:
+                im.putpixel((x, y), cor(papel, -20 if (x + y) % 2 else 0))   # folhas
+            elif x == 2:
+                im.putpixel((x, y), cor(capa_esc))                            # lombada
+            else:
+                im.putpixel((x, y), cor(capa, (x * 7 + y * 3) % 9 - 4))
+    for x in range(3, 13):
+        im.putpixel((x, 2), cor(capa, 30))
+    # onda dourada na capa
+    for x, y in [(4, 8), (5, 7), (6, 7), (7, 8), (8, 9), (9, 9), (10, 8), (11, 7)]:
+        im.putpixel((x, y), cor(ouro))
+    for x, y in [(5, 10), (6, 11), (7, 11), (8, 10), (9, 11), (10, 11)]:
+        im.putpixel((x, y), cor(ouro, -40))
+    # marcador
+    im.putpixel((10, 14), cor((190, 44, 40)))
+    im.putpixel((10, 15), cor((190, 44, 40)))
+    return im
+
+
 # ================================================================ receitas
 def shaped(padrao, chaves_, resultado, qtd=1):
     k = {}
@@ -704,6 +832,9 @@ def receitas():
                                        E + "concreto_de_barragem", 8),
         "comporta": shaped(["CIC", "CTC", "CTC"], {"C": E + "concreto_de_barragem", "I": "minecraft:iron_ingot",
                                                    "T": "minecraft:iron_trapdoor"}, E + "comporta"),
+        "guia_do_estuario": {"type": "minecraft:crafting_shapeless", "category": "misc",
+                             "ingredients": [{"item": "minecraft:book"}, {"item": "minecraft:kelp"}],
+                             "result": {"id": E + "guia_do_estuario", "count": 1}},
         "filtro_osmotico": shaped(["SPS", "PKP", "SPS"], {"S": "minecraft:string", "P": "minecraft:paper",
                                                           "K": "minecraft:dried_kelp"}, E + "filtro_osmotico"),
         "moinho_de_mare": shaped(["LPL", "PCP", "LPL"], {"L": "#minecraft:logs", "P": "#minecraft:planks",
@@ -868,6 +999,7 @@ def main():
             filtro.putpixel((x, y), cor(c, rng.randint(-8, 8)))
     os.makedirs(os.path.join(ASSETS, "textures", "item"), exist_ok=True)
     filtro.save(os.path.join(ASSETS, "textures", "item", "filtro_osmotico.png"))
+    t_guia().save(os.path.join(ASSETS, "textures", "item", "guia_do_estuario.png"))
 
     # limpa modelos/estados antigos
     for pasta in ["blockstates", os.path.join("models", "block"), os.path.join("models", "item"), "items"]:
@@ -890,6 +1022,8 @@ def main():
                 {"parent": f"{MODID}:block/concreto_de_barragem"})
     salvar_json(os.path.join(ASSETS, "models", "item", "filtro_osmotico.json"),
                 {"parent": "minecraft:item/generated", "textures": {"layer0": f"{MODID}:item/filtro_osmotico"}})
+    salvar_json(os.path.join(ASSETS, "models", "item", "guia_do_estuario.json"),
+                {"parent": "minecraft:item/generated", "textures": {"layer0": f"{MODID}:item/guia_do_estuario"}})
 
     # maquinas: modelo so com particula + item desenhado pelo GeckoLib
     for (bid, modelo, tier, _pt, _en, _f) in BLOCOS_MAQUINA:
@@ -905,7 +1039,7 @@ def main():
     for (bid, _m, _t, npt, nen, _f) in BLOCOS_MAQUINA:
         pt[f"block.{MODID}.{bid}"] = npt
         en[f"block.{MODID}.{bid}"] = nen
-    for k, (a, b) in TEXTOS.items():
+    for k, (a, b) in list(TEXTOS.items()) + list(GUIA.items()):
         pt[k] = a
         en[k] = b
     gerar_cabos(tex_dir, pt, en)

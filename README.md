@@ -25,6 +25,9 @@ Toda a energia é **FE (Forge Energy)**, compatível com cabos e máquinas de ou
 
 Cada máquina tem sua própria tela com energia, produção, maré e o motivo de estar parada.
 
+Todo jogador ganha o **Guia do Estuário** ao entrar pela primeira vez: um livro (em português ou inglês) com
+cada máquina e sua receita.
+
 ## Compilar
 
 Precisa do **JDK 21**.

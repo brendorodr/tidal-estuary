@@ -2,6 +2,8 @@ Tidal Estuary adds tidal power to Minecraft. Build water wheels on the shore, si
 
 **Requires [GeckoLib](https://modrinth.com/mod/geckolib).** Minecraft 1.21.1, NeoForge.
 
+New players get the **Estuary Guide**, an in-game book (English or Portuguese) that walks through every machine and its recipe.
+
 ## How the tide works
 
 The sea rises and falls twice every Minecraft day. Mills and turbines follow the current, which is strongest halfway between high and low tide and almost stops when the tide turns. Full and new moons bring the strongest tides, quarter moons the weakest. There are no tides in the Nether or the End.

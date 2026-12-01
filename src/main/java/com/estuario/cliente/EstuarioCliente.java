@@ -17,7 +17,6 @@ import net.neoforged.neoforge.client.event.RegisterMenuScreensEvent;
 import net.neoforged.neoforge.client.extensions.common.IClientItemExtensions;
 import net.neoforged.neoforge.client.extensions.common.RegisterClientExtensionsEvent;
 import software.bernie.geckolib.renderer.GeoBlockRenderer;
-import software.bernie.geckolib.renderer.GeoItemRenderer;
 
 @EventBusSubscriber(modid = Estuario.MODID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 public final class EstuarioCliente {
@@ -47,11 +46,11 @@ public final class EstuarioCliente {
     public static void registrarItens(RegisterClientExtensionsEvent event) {
         Item[] itens = ModItems.MAQUINAS.stream().map(i -> (Item) i.get()).toArray(Item[]::new);
         event.registerItem(new IClientItemExtensions() {
-            private GeoItemRenderer<ItemMaquina> renderer;
+            private RendererItemMaquina renderer;
 
             @Override
             public BlockEntityWithoutLevelRenderer getCustomRenderer() {
-                if (renderer == null) renderer = new GeoItemRenderer<>(new ModeloItemMaquina());
+                if (renderer == null) renderer = new RendererItemMaquina();
                 return renderer;
             }
         }, itens);

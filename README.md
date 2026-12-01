@@ -41,3 +41,7 @@ Precisa do **JDK 21**.
 - `blockbench/` — modelos para visualizar no Blockbench (fonte da verdade é o script acima)
 
 O id interno do mod é `estuario`.
+
+## Licença
+
+[MIT](LICENSE) — livre para usar, modificar e redistribuir, mantendo o aviso de copyright.

@@ -4,7 +4,7 @@ license = "MIT"
 
 [[mods]]
 modId = "estuario"
-version = "1.0.0"
+version = "${mod_version}"
 displayName = "Tidal Estuary"
 displayURL = "https://github.com/brendorodr/tidal-estuary"
 issueTrackerURL = "https://github.com/brendorodr/tidal-estuary/issues"

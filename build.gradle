@@ -53,6 +53,15 @@ tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
 }
 
+// A versao do mod vem do gradle.properties (mod_version) para o neoforge.mods.toml
+processResources {
+    def props = [mod_version: mod_version]
+    inputs.properties props
+    filesMatching('META-INF/neoforge.mods.toml') {
+        expand props
+    }
+}
+
 // ---------------------------------------------------------------------------
 // Publicacao automatica: ./gradlew publishMods
 // Envia o jar para CurseForge, Modrinth e GitHub Releases de uma vez.
